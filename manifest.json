@@ -1,0 +1,8 @@
+{
+  "short_name": "MXSA",
+  "name": "MXSA Gaming TV Console",
+  "start_url": "index.html",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#000000"
+}
